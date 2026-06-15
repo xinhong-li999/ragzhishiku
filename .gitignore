@@ -1,0 +1,26 @@
+# 环境变量（包含敏感信息，不要提交到 Git！）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 数据
+backend/data/
+qdrant_data/
+
+# 系统文件
+.DS_Store
+Thumbs.db
