@@ -34,7 +34,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/你的用户名/rag-knowledge-base.git
+git clone https://github.com/xinhong-li999/ragzhishiku.git
 cd rag-knowledge-base
 ```
 
